@@ -1,0 +1,21 @@
+{
+  "fps": 30,
+  "scenes": [
+    { "id": "eyeOpen", "frames": 24 },
+    { "id": "eyeQuestion", "frames": 54 },
+    { "id": "static1", "frames": 8 },
+    { "id": "wrongQuestion", "frames": 36 },
+    { "id": "montageA", "frames": 42 },
+    { "id": "bostrom", "frames": 54 },
+    { "id": "equation", "frames": 66 },
+    { "id": "conditions", "frames": 60 },
+    { "id": "montageB", "frames": 32 },
+    { "id": "lock", "frames": 60 },
+    { "id": "consciousness", "frames": 66 },
+    { "id": "feel", "frames": 60 },
+    { "id": "redWipe", "frames": 18 },
+    { "id": "question", "frames": 96 },
+    { "id": "endCard", "frames": 54 },
+    { "id": "eyeClose", "frames": 30 }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "dossier-simulation-video",
+  "private": true,
+  "description": "Teaser vidéo du Dossier Simulation, images générées par code avec Remotion.",
+  "scripts": {
+    "audio": "python3 scripts/sound.py public/sound.wav",
+    "studio": "remotion studio src/index.ts",
+    "render:vertical": "remotion render src/index.ts Vertical out/simulation-vertical.mp4",
+    "render:paysage": "remotion render src/index.ts Paysage out/simulation-paysage.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.535",
+    "@remotion/google-fonts": "4.0.535",
+    "@remotion/media": "4.0.535",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.535"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "typescript": "^5"
+  }
+}
