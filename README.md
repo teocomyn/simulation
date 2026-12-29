@@ -33,7 +33,7 @@ Formulation retenue dans tout le dossier :
 ## Site
 
 En ligne : **https://simulation42.vercel.app**. Le site rend le corpus tel quel, sans
-résumé substitué : 38 textes, 14 sections, recherche plein texte, et 10 instruments
+résumé substitué : 39 textes, 14 sections, recherche plein texte, et 10 instruments
 (trilemme, H1–H8, BF = 1, décohérence, 51 fact-checks, Règle 0…).
 
 En local :

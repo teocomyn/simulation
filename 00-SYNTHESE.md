@@ -73,6 +73,11 @@ plus de connaître la proportion de simulés. Le poids repose alors entièrement
 principe d'indifférence, que d'autres travaux jugent sans légitimité a priori (Adlam,
 *BJPS*, 2024). Voir [10-ACTUALISATION](10-ACTUALISATION/01-etat-de-l-art-2026.md) §12.
 
+**Et le « 50-50 » de la presse ?** Il vient d'un calcul de Kipping (*Universe*, 2020), qui
+donne en réalité moins de 50 %. Ce plafond est exactement le pari de départ du calcul : avec
+10 % au départ, la même méthode rend 10 %. Voir
+[01-ARGUMENT/04](01-ARGUMENT/04-combien-vaut-la-probabilite.md).
+
 **Verdict.** L'argument de Bostrom est valide et intéressant comme structure conditionnelle.
 Il n'établit aucune probabilité inconditionnelle sans un principe d'indifférence que la
 littérature ne tient pas pour acquis. Le chiffre de Musk — « une chance sur

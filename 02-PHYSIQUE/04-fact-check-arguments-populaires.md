@@ -8,8 +8,8 @@ Douze arguments qui circulent, y compris dans le corpus de départ. Verdict par 
 
 **Verdict : ❌ Faux tel que formulé. C'est l'argument le plus répandu et le plus erroné du domaine.**
 
-C'est l'argument central de Rich Terrile dans le corpus, et l'analogie du frigo derrière
-les volets fermés.
+C'est l'argument central de Rich Terrile, et l'analogie du réfrigérateur derrière les
+volets fermés.
 
 ### Ce qui ne va pas
 
@@ -26,9 +26,8 @@ les volets fermés.
 3. **Le saut du quantique au macroscopique est illégitime.** L'indétermination
    quantique concerne des degrés de liberté isolés et protégés. Votre réfrigérateur
    est en interaction permanente avec l'air, les photons thermiques, le sol. Il ne
-   « cesse pas d'être calculé » quand vous fermez les volets. Le corpus a la lucidité
-   de noter que « passer du quantique au macro ferait bondir un physicien » — c'est exact,
-   et cela suffit à disqualifier l'analogie.
+   cesse pas d'« être calculé » quand vous fermez les volets. Passer ainsi du quantique
+   au macroscopique suffit à disqualifier l'analogie.
 
 4. **L'analogie s'inverse.** Dans un jeu, le rendu à la demande est une **optimisation**
    qui produit des artefacts détectables (popping, latence, incohérences aux transitions).
@@ -56,7 +55,7 @@ part modifie ce qui est observable ailleurs. La non-signalisation l'interdit.
 L'analogie GTA tombe donc **deux fois**, par deux chemins indépendants : la décohérence
 et la non-signalisation.
 
-*(Cette objection vient du fil de commentaires du corpus — voir
+*(Cette objection vient d'un fil de commentaires public — voir
 [13-RECEPTION/01](../13-RECEPTION/01-fil-de-commentaires.md) §3.)*
 
 ### La citation d'Einstein
@@ -104,8 +103,11 @@ et certaines observations la contraignent : la propagation de photons gamma sur 
 distances cosmologiques n'a montré aucune dispersion dépendante de l'énergie, ce qui
 exclut plusieurs modèles d'espace-temps discret.
 
-Le corpus a raison de signaler cette erreur : elle est explicitement identifiée dans
-le projet SIMULATION PROTOCOL comme « le genre de raccourci qu'il faut éliminer ».
+La nuance qui manque presque toujours : ce sont les modèles à effet **linéaire** qui sont
+exclus, jusqu'à dix fois l'énergie de Planck. Le cas **quadratique**, celui d'un réseau
+régulier, n'est contraint qu'à environ `7 × 10¹¹ GeV`, très loin sous cette échelle (LHAASO
+2024). Un « pixel » n'est donc ni observé, ni totalement exclu : voir
+[11-MATHEMATIQUES/03](../11-MATHEMATIQUES/03-bornes-physiques-et-complexite.md) §6.
 
 ---
 
@@ -125,7 +127,7 @@ calculateur — c'est précisément la position de Tegmark, qui est **incompatib
 avec l'hypothèse du simulateur, pas identique à elle.
 
 Demander « sur quel ordinateur tourne l'univers ? » quand on tient une ontologie
-informationnelle est une erreur de catégorie, exactement comme le note le corpus :
+informationnelle est une erreur de catégorie :
 « sur quel ordinateur le nombre 7 fonctionne-t-il ? »
 
 ---
@@ -184,9 +186,8 @@ Trois objections :
 3. **Aucune trace d'optimisation.** Toute stratégie d'optimisation laisse des artefacts.
    On n'en observe aucun.
 
-**Statut correct :** hypothèse de conception intéressante, pas indice.
-Le corpus le formule d'ailleurs correctement — « c'est une extrapolation
-computationnelle », « aucune observation actuelle ne démontre ce mécanisme ».
+**Statut correct :** hypothèse de conception intéressante, pas indice. C'est une
+extrapolation computationnelle : aucune observation actuelle ne démontre ce mécanisme.
 
 ---
 
@@ -205,7 +206,9 @@ population. Ce sont les trois conditions non démontrées de
 [01-ARGUMENT/02](../01-ARGUMENT/02-la-faille-probabiliste.md).
 
 Compter des consoles n'est pas compter des observateurs. Le chiffre a une précision
-rhétorique, pas quantitative.
+rhétorique, pas quantitative. Le seul calcul publié donne un résultat bien plus bas, moins
+de 50 %, et il dépend lui aussi entièrement de son hypothèse de départ : voir
+[01-ARGUMENT/04](../01-ARGUMENT/04-combien-vaut-la-probabilite.md).
 
 ---
 

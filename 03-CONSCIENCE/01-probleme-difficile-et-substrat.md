@@ -12,7 +12,7 @@ Formulé par David Chalmers en 1995. La distinction fondatrice :
 | Discrimination des stimuli, intégration de l'information, rapport verbal, contrôle du comportement, différence veille/sommeil | **Pourquoi tout cela s'accompagne-t-il d'une expérience vécue ?** |
 | Solubles en principe par les neurosciences | Aucun début de solution |
 
-Le corpus le formule très correctement : on sait décrire ce qui se passe dans le cerveau
+On sait décrire ce qui se passe dans le cerveau
 quand on voit une scène — rétine, nerf optique, aires activées — mais rien de cette
 description n'explique **l'effet que cela fait** de la voir.
 

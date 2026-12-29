@@ -87,7 +87,7 @@ qu'on ne croit*. La première appelle une évasion. La seconde n'appelle rien.
 
 ## 5. Le lien avec les traditions non occidentales
 
-Le corpus note que la science moderne « viendrait valider des intuitions mystiques
+On lit souvent que la science moderne « viendrait valider des intuitions mystiques
 anciennes ». Il faut être précis, parce que c'est là que le discours dérape le plus
 souvent.
 

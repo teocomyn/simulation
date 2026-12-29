@@ -26,6 +26,14 @@ sources secondaires et références culturelles.
   le point de vue du contextualisme dialectique*, **Philosophiques** 43(2), p. 371-389,
   2016, DOI 10.7202/1038211ar.
   *Le choix de la classe de référence produit des conclusions de niveaux différents.*
+- David Kipping, *A Bayesian Approach to the Simulation Argument*, **Universe** 6(8), 109,
+  2020, DOI 10.3390/universe6080109 ; arXiv:2008.12254.
+  *La source du « 50-50 ». Le papier donne moins de 50 %, à partir d'un pari de départ à une
+  chance sur deux. Analyse en [01-ARGUMENT/04](../01-ARGUMENT/04-combien-vaut-la-probabilite.md).*
+- Anil Ananthaswamy, *Do We Live in a Simulation? Chances Are about 50–50*, **Scientific
+  American**, 13 octobre 2020. *Source secondaire : l'article de presse qui a répandu le
+  chiffre.* —
+  https://www.scientificamerican.com/article/do-we-live-in-a-simulation-chances-are-about-50-50/
 - Recueil : https://philarchive.org/s/simulation%20argument
 
 **La classe de référence, 2024-2026** *(balayage du 25 octobre 2026, détail en

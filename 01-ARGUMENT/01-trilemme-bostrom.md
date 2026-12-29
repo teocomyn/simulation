@@ -64,8 +64,11 @@ son autorité.
 | « C'est une théorie scientifique » | C'est un argument philosophique, publié comme tel |
 | « La preuve, c'est le progrès des jeux vidéo » | L'extrapolation technologique sert à motiver P2, elle ne démontre rien |
 
-Bostrom lui-même a répété qu'il n'attribuait pas une probabilité élevée à la troisième
-branche en particulier, et qu'il considérait les trois comme ouvertes.
+Dans sa FAQ v2.0 (2025), Bostrom attribue une probabilité « substantielle » à l'hypothèse
+de simulation, refuse de donner un chiffre pour ne pas suggérer une fausse précision, et
+juge qu'il faut garder une probabilité non négligeable à chacune des trois branches. Les
+chiffres qui circulent sont examinés un par un en
+[04](04-combien-vaut-la-probabilite.md).
 
 ## 5. Les branches (1) et (2) sont sous-analysées
 
