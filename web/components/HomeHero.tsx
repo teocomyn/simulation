@@ -114,14 +114,14 @@ export function HomeHero({
               )}
             </div>
             <div className="mt-10 flex flex-wrap gap-3">
-              <Link href="/synthese" className="btn btn-primary">
-                Lire la synthèse
+              <Link href="/theorie-de-la-simulation" className="btn btn-primary">
+                L&apos;essentiel en 5 minutes
               </Link>
               <Link
-                href="/outils"
+                href="/synthese"
                 className="btn border border-[#eaf9ff]/50 text-[#fffdf8] hover:bg-[#fffdf8] hover:text-[#031c26]"
               >
-                Ouvrir les instruments
+                Lire la synthèse
               </Link>
               <a
                 href="#sommaire"

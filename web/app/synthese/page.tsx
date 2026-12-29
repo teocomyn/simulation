@@ -12,9 +12,9 @@ import { breadcrumbJsonLd, scholarlyArticleJsonLd } from "@/lib/schema";
 import { docOgImage, formatDateFr, pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Synthèse",
+  title: "Synthèse : où en est l'hypothèse de simulation",
   description:
-    "Position d'ensemble du Dossier Simulation : quatre questions séparées, verdict sur Bostrom, verrou de la conscience, Règle 0.",
+    "L'état de la question en un seul texte : quatre questions à séparer, le verdict sur Bostrom, le verrou de la conscience et la Règle 0.",
   path: "/synthese",
   type: "article",
   image: docOgImage("synthese"),

@@ -16,7 +16,7 @@ export default function PiegesPage() {
       <h1 className="mt-3 font-display text-4xl text-ink">Un piège nommé est un piège repérable</h1>
       <div className="mt-10 grid gap-4 md:grid-cols-2">
         {traps.map((p) => (
-          <article key={p.id} className="border border-line bg-bg-2 p-5">
+          <article key={p.id} id={p.id} className="scroll-mt-24 border border-line bg-bg-2 p-5 target:border-brass">
             <p className="font-mono text-xs text-brass">{p.id}</p>
             <h2 className="mt-2 font-display text-2xl text-ink">{p.title}</h2>
             <p className="mt-3 text-sm leading-6 text-ink-2">{p.form}</p>

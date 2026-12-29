@@ -42,7 +42,7 @@ export const sections: Section[] = [
     id: "argument",
     number: "01",
     title: "L'argument",
-    blurb: "Le trilemme de Bostrom, sa faille probabiliste, la généalogie du doute.",
+    blurb: "Le trilemme de Bostrom, sa faille probabiliste, la probabilité chiffrée, la généalogie du doute.",
   },
   {
     id: "physique",
@@ -154,6 +154,15 @@ export const docs: Doc[] = [
     title: "Généalogie du doute",
     thesis:
       "Chaque époque emprunte sa métaphore du réel à sa technologie dominante.",
+  },
+  {
+    slug: "argument/probabilite",
+    file: "01-ARGUMENT/04-combien-vaut-la-probabilite.md",
+    section: "argument",
+    title: "Combien vaut la probabilité ?",
+    thesis:
+      "Le seul calcul publié donne moins de 50 %, et ce plafond est exactement le pari de départ.",
+    starred: true,
   },
   {
     slug: "physique/arguments-physiques",

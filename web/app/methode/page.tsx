@@ -63,6 +63,16 @@ export default function MethodePage() {
           affiche ce fichier. Les instruments (trilemme, Bayes, H1–H8, fact-check) sont
           extraits de ces textes. Aucun chiffre n&apos;est inventé pour l&apos;interface.
         </p>
+        <p>
+          Les <Link href="/questions">pages de questions</Link> donnent une réponse courte, rédigée
+          pour le site, puis affichent les passages du corpus dont elle est tirée.
+        </p>
+        <h2>Corrections</h2>
+        <p>
+          Quand une erreur est trouvée, le texte est corrigé et l&apos;erreur reste visible sur la
+          page <Link href="/corrections">Corrections</Link>, avec la version d&apos;avant et celle
+          d&apos;après.
+        </p>
         <h2>Règle 0</h2>
         <p>
           Une hypothèse de simulation qui ne produit pas au moins une observation où elle

@@ -29,7 +29,7 @@ const mono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(siteOrigin()),
   title: {
-    default: `${SITE_NAME}, le niveau fondamental`,
+    default: `Vivons-nous dans une simulation ? · ${SITE_NAME}`,
     template: `%s · ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: `${SITE_NAME}, le niveau fondamental`,
+    title: `Vivons-nous dans une simulation ? · ${SITE_NAME}`,
     description: SITE_DESCRIPTION,
     locale: "fr_FR",
     type: "website",

@@ -1,10 +1,11 @@
 import { docHref, docs, getSection, sections } from "./catalog";
+import { asked, askedHref } from "./data/asked";
 
 export type JumpItem = {
   href: string;
   title: string;
   hint: string;
-  group: "Page" | "Section" | "Texte" | "Instrument";
+  group: "Page" | "Question" | "Section" | "Texte" | "Instrument";
 };
 
 export const instruments = [
@@ -71,18 +72,27 @@ export function adjacentInstruments(href: string) {
 
 const pages: JumpItem[] = [
   { href: "/", title: "Accueil", hint: "Couverture et parcours", group: "Page" },
+  { href: "/theorie-de-la-simulation", title: "Théorie de la simulation", hint: "L'essentiel en 5 minutes", group: "Page" },
+  { href: "/questions", title: "Questions", hint: `${asked.length} questions, une réponse courte à chacune`, group: "Page" },
   { href: "/synthese", title: "Synthèse", hint: "Position d'ensemble", group: "Page" },
   { href: "/explorer", title: "Corpus", hint: `${docs.length} textes`, group: "Page" },
   { href: "/outils", title: "Instruments", hint: "Calculateurs et cartes", group: "Page" },
   { href: "/sources", title: "Sources", hint: "Bibliographie et fact-check", group: "Page" },
   { href: "/recherche", title: "Recherche intégrale", hint: `Texte complet des ${docs.length} documents`, group: "Page" },
   { href: "/methode", title: "Méthode", hint: "Règle 0 et colophon", group: "Page" },
+  { href: "/corrections", title: "Corrections", hint: "Les erreurs corrigées depuis la mise en ligne", group: "Page" },
   { href: "/glossaire", title: "Glossaire", hint: "Q, H, A, P", group: "Page" },
 ];
 
 export function jumpIndex(): JumpItem[] {
   return [
     ...pages,
+    ...asked.map((q) => ({
+      href: askedHref(q.slug),
+      title: q.question,
+      hint: q.verdict,
+      group: "Question" as const,
+    })),
     ...sections.map((s) => ({
       href: `/s/${s.id}`,
       title: s.title,

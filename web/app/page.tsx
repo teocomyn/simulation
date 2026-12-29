@@ -4,6 +4,8 @@ import { latestUpdate } from "@/lib/dates";
 import { JsonLd } from "@/components/JsonLd";
 import { StarLegend } from "@/components/StarLegend";
 import { docs, sections } from "@/lib/catalog";
+import { VerdictTag } from "@/components/VerdictTag";
+import { asked, askedHref } from "@/lib/data/asked";
 import { hypotheses } from "@/lib/data/ontologies";
 import { questions, results } from "@/lib/data/questions";
 import { faqFromQuestions } from "@/lib/schema";
@@ -18,11 +20,51 @@ const shortPath = [
 
 const pivots = docs.filter((d) => d.starred);
 
+/** Les six questions les plus posées, dans l'ordre où elles arrivent. */
+const frontQuestions = [
+  "probabilite-de-vivre-dans-une-simulation",
+  "un-scientifique-a-prouve-la-simulation",
+  "physique-quantique-et-simulation",
+  "elon-musk-une-chance-sur-des-milliards",
+  "bug-dans-la-simulation",
+  "si-nous-etions-dans-une-simulation",
+].flatMap((slug) => asked.filter((q) => q.slug === slug));
+
 export default function HomePage() {
   return (
     <main>
       <JsonLd data={faqFromQuestions()} />
       <HomeHero docCount={docs.length} sectionCount={sections.length} updated={latestUpdate()} />
+
+      <section id="reponses" className="border-b border-line">
+        <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <h2 className="display text-4xl text-ink">Vivons-nous dans une simulation&nbsp;?</h2>
+            <Link href="/questions" className="text-sm text-brass underline underline-offset-4">
+              Les {asked.length} questions
+            </Link>
+          </div>
+          <p className="mt-4 max-w-3xl text-lg leading-8 text-muted">
+            Personne ne le sait. Mais on peut dire ce que vaut chaque argument de la{" "}
+            <Link href="/theorie-de-la-simulation" className="text-brass underline underline-offset-4">
+              théorie de la simulation
+            </Link>
+            .
+          </p>
+          <ul className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {frontQuestions.map((q) => (
+              <li key={q.slug}>
+                <Link href={askedHref(q.slug)} className="surface group flex h-full flex-col justify-between gap-5 p-6">
+                  <h3 className="font-display text-xl leading-snug text-ink group-hover:text-brass">{q.question}</h3>
+                  <span>
+                    <VerdictTag tone={q.tone}>{q.verdict}</VerdictTag>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
 
       <section id="sommaire" className="border-b border-line">
         <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
@@ -39,7 +81,7 @@ export default function HomePage() {
             subjective.
           </p>
           <nav className="page-jump mt-10" aria-label="Dans cette page">
-            <a href="#sommaire">Questions</a>
+            <a href="#sommaire">Quatre questions</a>
             <a href="#parcours">Parcours</a>
             <a href="#resultats">Résultats</a>
             <a href="#ontologie">Ontologie</a>

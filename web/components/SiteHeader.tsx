@@ -9,6 +9,7 @@ import { BrandMark } from "./BrandMark";
 import { openCommandPalette } from "./CommandPalette";
 
 const nav = [
+  { href: "/questions", label: "Questions" },
   { href: "/synthese", label: "Synthèse" },
   { href: "/explorer", label: "Corpus" },
   { href: "/outils", label: "Instruments" },
@@ -97,7 +98,7 @@ export function SiteHeader() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-7 md:flex" aria-label="Principal" suppressHydrationWarning>
+        <nav className="hidden items-center gap-5 md:flex lg:gap-7" aria-label="Principal" suppressHydrationWarning>
           {nav.map((item) => {
             const active = pathname === item.href || pathname.startsWith(`${item.href}/`);
             return (
@@ -128,7 +129,7 @@ export function SiteHeader() {
           >
             <span aria-hidden="true">⌕</span>
             <span className="hidden sm:inline">Chercher</span>
-            <kbd className="ml-1 hidden border border-line px-1.5 py-0.5 text-[10px] tracking-normal text-dim md:inline">
+            <kbd className="ml-1 hidden border border-line px-1.5 py-0.5 text-[10px] tracking-normal text-dim lg:inline">
               ⌘K
             </kbd>
           </button>

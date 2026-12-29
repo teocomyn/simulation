@@ -1,4 +1,5 @@
 import { docHref, type Doc, type Section } from "@/lib/catalog";
+import { asked } from "@/lib/data/asked";
 import { questions } from "@/lib/data/questions";
 import {
   DATE_PUBLISHED,
@@ -104,6 +105,43 @@ export function scholarlyArticleJsonLd({
   };
 }
 
+/** Page de réponse : un article court, adossé aux textes du corpus qu'il cite. */
+export function articleJsonLd({
+  title,
+  description,
+  path,
+  dateModified = DATE_PUBLISHED,
+  datePublished = "2026-12-29",
+  citations = [],
+}: {
+  title: string;
+  description: string;
+  path: string;
+  dateModified?: string;
+  datePublished?: string;
+  citations?: string[];
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": `${absoluteUrl(path)}#article`,
+    headline: title,
+    description,
+    datePublished,
+    dateModified: dateModified > datePublished ? dateModified : datePublished,
+    inLanguage: IN_LANGUAGE,
+    isPartOf: { "@id": absoluteUrl("/#website") },
+    author: { "@id": absoluteUrl("/#organization") },
+    publisher: { "@id": absoluteUrl("/#organization") },
+    mainEntityOfPage: absoluteUrl(path),
+    citation: citations.map((c) => absoluteUrl(c)),
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: [".answer-block", "h1"],
+    },
+  };
+}
+
 export function collectionJsonLd(section: Section, itemCount: number) {
   return {
     "@context": "https://schema.org",
@@ -128,6 +166,20 @@ export function faqFromQuestions() {
         "@type": "Answer",
         text: q.body,
       },
+    })),
+  };
+}
+
+/** Questions et réponses affichées sur /questions. */
+export function faqFromAsked() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: asked.map((q) => ({
+      "@type": "Question",
+      name: q.question,
+      url: absoluteUrl(`/questions/${q.slug}`),
+      acceptedAnswer: { "@type": "Answer", text: q.answer },
     })),
   };
 }

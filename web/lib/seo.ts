@@ -26,9 +26,10 @@ export function formatDateFr(iso = DATE_PUBLISHED) {
 }
 
 export const SITE_DESCRIPTION =
-  "Revue de référence sur l'hypothèse de simulation. Quatre questions séparées, un argument conditionnel, un verrou : la conscience. Nous cherchons la vérité, pas la simulation.";
+  "Vivons-nous dans une simulation ? La théorie de la simulation examinée sans parti pris : l'argument de Bostrom, les preuves annoncées et ce qu'elles valent, sources à l'appui.";
 
 export const SITE_KEYWORDS = [
+  "théorie de la simulation",
   "hypothèse de simulation",
   "Bostrom",
   "trilemme",

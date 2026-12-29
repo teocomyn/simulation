@@ -18,6 +18,18 @@ function stripOutsideCode(text: string) {
     .replace(/—/g, ", ");
 }
 
+/**
+ * Espaces insécables du français : « 10 % », « pourquoi ? », « mot : ».
+ * Sans elles, le signe se retrouve seul en début de ligne sur téléphone.
+ * Le code, en bloc ou en ligne, n'est pas touché.
+ */
+export function frenchSpacing(text: string) {
+  return text.replace(
+    /```[\s\S]*?```|`[^`\n]*`|(?<=\S) ([:;?!%»])(?=[\s*_).,;|\]]|$)|« /g,
+    (match, sign?: string) => (sign ? `\u00a0${sign}` : match === "« " ? "«\u00a0" : match),
+  );
+}
+
 export function stripEmDashes(markdown: string) {
   let out = "";
   let last = 0;

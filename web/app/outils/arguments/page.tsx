@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { popularArguments } from "@/lib/data/arguments";
+import { askedForArgument, askedHref } from "@/lib/data/asked";
 import { useLocationSearch, writeQuery } from "@/lib/query-state";
 
 export default function ArgumentsPage() {
@@ -10,6 +11,7 @@ export default function ArgumentsPage() {
   const [picked, setPicked] = useState<string | null>(null);
   const id = picked ?? (popularArguments.some((a) => a.id === fromUrl) ? fromUrl! : popularArguments[0].id);
   const active = popularArguments.find((a) => a.id === id) ?? popularArguments[0];
+  const question = askedForArgument(active.id);
 
   function setId(next: string) {
     setPicked(next);
@@ -47,8 +49,11 @@ export default function ArgumentsPage() {
           <h2 className="mt-3 font-display text-3xl text-ink">{active.title}</h2>
           <p className="mt-4 font-display text-xl italic text-ink-2">« {active.claim} »</p>
           <p className="mt-6 text-base leading-7 text-muted">{active.why}</p>
-          <Link href={active.href} className="mt-6 inline-block text-sm text-brass">
-            Lire le développement →
+          <Link
+            href={question ? askedHref(question.slug) : active.href}
+            className="mt-6 inline-block text-sm text-brass underline underline-offset-4"
+          >
+            {question ? "Lire la réponse complète" : "Lire le développement"}
           </Link>
         </article>
       </div>

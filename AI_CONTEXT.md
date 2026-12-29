@@ -13,6 +13,8 @@ A research dossier on the simulation hypothesis, constituted 29 August 2026. The
 - Do not invent claims. Status labels stay on every assertion.
 - Status labels are written as inline code (`[ÉTABLI]`) and rendered as badges; a label must start with a head word listed in `web/lib/status.ts` (a test enforces it).
 - Per-text dates come from git through `web/lib/data/doc-dates.json` (`npm run dates`), never from a hard-coded constant.
+- Question pages (`/questions/*`) quote the corpus: only the short answer and verdict live in `web/lib/data/asked.ts`, and they must not say more than the texts they cite.
+- Any factual error corrected after publication (13 September 2026) gets an entry in `web/lib/data/corrections.ts`. Typos and plain additions do not.
 
 ## Site
 

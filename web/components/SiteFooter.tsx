@@ -21,6 +21,12 @@ export function SiteFooter() {
             </p>
           </div>
           <nav className="grid grid-cols-2 gap-x-10 gap-y-1 text-sm text-muted">
+            <Link href="/theorie-de-la-simulation" className="inline-flex min-h-11 items-center hover:text-ink">
+              Théorie de la simulation
+            </Link>
+            <Link href="/questions" className="inline-flex min-h-11 items-center hover:text-ink">
+              Questions
+            </Link>
             <Link href="/synthese" className="inline-flex min-h-11 items-center hover:text-ink">
               Synthèse
             </Link>
@@ -41,6 +47,9 @@ export function SiteFooter() {
             </Link>
             <Link href="/methode" className="inline-flex min-h-11 items-center hover:text-ink">
               Méthode
+            </Link>
+            <Link href="/corrections" className="inline-flex min-h-11 items-center hover:text-ink">
+              Corrections
             </Link>
             <Link href="/outils/protocole" className="inline-flex min-h-11 items-center hover:text-ink">
               Règle 0

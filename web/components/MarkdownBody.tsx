@@ -8,7 +8,7 @@ import Link from "next/link";
 import { flattenText, prettyLinkLabel, rewriteCorpusHref, slugifyHeading, uniqueHeadingId } from "@/lib/links";
 import { isStatusLabel, statusPattern } from "@/lib/status";
 import { StatusBadge } from "./StatusBadge";
-import { stripEmDashes } from "@/lib/copy";
+import { frenchSpacing, stripEmDashes } from "@/lib/copy";
 
 function decorate(text: string) {
   const parts: ReactNode[] = [];
@@ -141,7 +141,7 @@ export function MarkdownBody({
         rehypePlugins={[rehypeKatex]}
         components={makeComponents()}
       >
-        {stripEmDashes(skipFirstH1 ? markdown.replace(/^#\s.+\n+/, "") : markdown)}
+        {frenchSpacing(stripEmDashes(skipFirstH1 ? markdown.replace(/^#\s.+\n+/, "") : markdown))}
       </Markdown>
     </div>
   );
